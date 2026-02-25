@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Career Recommendation Engine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Career Recommendation Engine</h1>
+
+        <form id="careerForm">
+
+            <label>Education Level:</label>
+            <select id="education">
+                <option value="highschool">High School</option>
+                <option value="diploma">Diploma</option>
+                <option value="bachelor">Bachelor's Degree</option>
+                <option value="master">Master's Degree</option>
+            </select>
+
+            <label>Interests:</label>
+            <select id="interest">
+                <option value="technology">Technology</option>
+                <option value="business">Business</option>
+                <option value="arts">Arts</option>
+                <option value="healthcare">Healthcare</option>
+            </select>
+
+            <label>Skills:</label>
+            <select id="skills">
+                <option value="programming">Programming</option>
+                <option value="communication">Communication</option>
+                <option value="design">Design</option>
+                <option value="analysis">Analysis</option>
+            </select>
+
+            <label>Preferred Industry:</label>
+            <select id="industry">
+                <option value="it">IT</option>
+                <option value="finance">Finance</option>
+                <option value="media">Media</option>
+                <option value="medical">Medical</option>
+            </select>
+
+            <button type="button" onclick="recommendCareer()">Get Recommendation</button>
+
+        </form>
+
+        <div id="result"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
